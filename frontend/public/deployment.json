@@ -1,0 +1,9 @@
+{
+  "chainId": 11155111,
+  "ownerAddress": "0xbE748C1A468477C578C6b64CDb9978B3Ed51bc17",
+  "agentAddress": "0x712C02dA1Df5Ef46F04Ab8E71bBd82ec74a28207",
+  "vendorAddress": "0x545f3C1ffE082eb2d151Cee1f229c5eE4B2Bd722",
+  "tokenAddress": "0x25C20c0193DFEe73CB3dce3Fc03E13636dB827E2",
+  "walletAddress": "0x6BE2DC72b53e29C5d6e6c25e9eB9F2CC62C24b9d",
+  "deployedAt": "2026-12-19T20:49:33.604Z"
+}

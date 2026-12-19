@@ -1,0 +1,30 @@
+{
+  "name": "quantumguard-ai",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Educational PQ-gated spending firewall for delegated autonomous agents",
+  "scripts": {
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "setup": "node scripts/create-credentials.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "test": "npm run compile && node --test tests/*.test.mjs",
+    "web": "npm --prefix frontend run dev",
+    "build:web": "npm --prefix frontend run build",
+    "agent": "node agent/server.mjs",
+    "demo": "node scripts/launch-local.mjs",
+    "rotate:agent": "node scripts/rotate-agent.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ethers": "^6.15.0"
+  },
+  "devDependencies": {
+    "hardhat": "^3.25.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
